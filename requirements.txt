@@ -1,0 +1,11 @@
+torch
+sentence-transformers
+faiss-cpu
+numpy
+pandas
+pypdf
+openai
+streamlit
+fastapi
+uvicorn
+scikit-learn
